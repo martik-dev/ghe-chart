@@ -1,0 +1,25 @@
+{
+  "name": "ghe-chart",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/martik-dev/ghe-chart.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/martik-dev/ghe-chart/issues"
+  },
+  "homepage": "https://github.com/martik-dev/ghe-chart#readme",
+  "dependencies": {
+    "chart.js": "^4.5.1",
+    "chartjs-node-canvas": "^5.0.0",
+    "express": "^5.2.1"
+  }
+}
